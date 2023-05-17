@@ -1,5 +1,7 @@
 This page contains videos and resources used to create the project.
 
-[Scene setup](https://www.youtube.com/watch?v=Py8akSRnwuI&t=334s)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/Py8akSRnwuI" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+
 <br>
-[Basic player movement](https://www.youtube.com/watch?v=K1xZ-rycYY8&t=96s&ab_channel=bendux)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/K1xZ-rycYY8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
